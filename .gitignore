@@ -1,0 +1,10 @@
+target/
+/.build-tools/
+/.cache/
+/dist/
+/models/
+/eval/data/
+/eval/results/
+*.part
+__pycache__/
+.venv/

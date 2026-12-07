@@ -1,0 +1,4 @@
+[package]
+name = "flowtype-core"
+version.workspace = true
+edition.workspace = true

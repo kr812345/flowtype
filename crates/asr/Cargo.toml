@@ -1,0 +1,22 @@
+[package]
+name = "flowtype-asr"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = []
+gpu = ["whisper-rs/vulkan"]
+
+[dependencies]
+flowtype-audio = { path = "../audio" }
+libloading = "=0.8.9"
+serde_json = "1"
+sha2 = "=0.10.9"
+tempfile = "3"
+whisper-rs = "=0.16.0"
+
+[target.'cfg(windows)'.dependencies]
+ureq = { version = "=3.1.4", default-features = false, features = ["native-tls"] }
+
+[target.'cfg(not(windows))'.dependencies]
+ureq = { version = "=3.1.4", default-features = false, features = ["rustls"] }

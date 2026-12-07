@@ -1,0 +1,11 @@
+[package]
+name = "flowtype-audio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+hound = "=3.5.1"
+
+[target.'cfg(windows)'.dependencies]
+cpal = "=0.15.3"
+rtrb = "=0.3.2"
